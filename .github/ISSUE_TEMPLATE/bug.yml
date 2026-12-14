@@ -1,0 +1,26 @@
+name: Bug report · 问题反馈
+description: Report a reproducible problem · 反馈可复现的问题
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove private files, paths and metadata. Report vulnerabilities through the Security tab.
+        请移除私人文件、路径与元数据。漏洞请通过 Security 页面私密提交。
+  - type: input
+    id: environment
+    attributes:
+      label: Product version and OS · 产品版本与操作系统
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce · 复现步骤
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results · 预期和实际结果
+    validations:
+      required: true

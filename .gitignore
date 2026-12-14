@@ -1,0 +1,7 @@
+
+
+.agent/
+AGENTS.md
+.flutter-plugins-dependencies
+__pycache__/
+*.bundle
