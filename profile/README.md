@@ -14,7 +14,7 @@ Read a book, compare papers in tabs, or zoom in on a detail in a scan. When you 
 
 ## Inside LumaLeaf
 
-Our PDF engine, Quirewise, is written in C. [LumaLeaf Engine](https://github.com/LumaLeaf/lumaleaf-engine) connects it to Dart. Our Flutter apps share [interface components](https://github.com/LumaLeaf/lumaleaf-ui) and a [design system](https://github.com/LumaLeaf/lumaleaf-design).
+Our PDF engine, Quirewise, is written in C. [Quirewise PDF SDK for Dart](https://github.com/Quirewise/quirewise-pdf-sdk/tree/main/bindings/dart) provides the Dart bindings. Our Flutter apps share [interface components](https://github.com/LumaLeaf/lumaleaf-ui) and a [design system](https://github.com/LumaLeaf/lumaleaf-design).
 
 [Explore the components](https://github.com/LumaLeaf/lumaleaf-showcase) · [See how we test rendering](https://github.com/LumaLeaf/lumaleaf-reader/blob/main/PERFORMANCE.md)
 

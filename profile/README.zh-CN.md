@@ -14,7 +14,7 @@
 
 ## 技术与设计
 
-我们用 C 编写了 Quirewise PDF 引擎，通过 [LumaLeaf Engine](https://github.com/LumaLeaf/lumaleaf-engine) 接入 Dart。Flutter 应用共用一套[界面组件](https://github.com/LumaLeaf/lumaleaf-ui)和[设计系统](https://github.com/LumaLeaf/lumaleaf-design)。
+我们用 C 编写了 Quirewise PDF 引擎，通过 [Quirewise PDF SDK 的 Dart 绑定](https://github.com/Quirewise/quirewise-pdf-sdk/tree/main/bindings/dart) 连接 Flutter 应用。Flutter 应用共用一套[界面组件](https://github.com/LumaLeaf/lumaleaf-ui)和[设计系统](https://github.com/LumaLeaf/lumaleaf-design)。
 
 [浏览组件示例](https://github.com/LumaLeaf/lumaleaf-showcase) · [了解渲染测试方法](https://github.com/LumaLeaf/lumaleaf-reader/blob/main/PERFORMANCE.zh-CN.md)
 
