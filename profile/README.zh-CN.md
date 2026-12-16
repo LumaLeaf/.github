@@ -10,7 +10,7 @@
 
 静心读一本书，在多个标签间对照论文，或放大扫描页查看细节。再次打开文档时，可以从上次的阅读位置继续。
 
-**[下载 Windows x64 安装版](https://github.com/LumaLeaf/lumaleaf-reader/releases/download/v0.2.4/lumaleaf-reader-v0.2.4-win-x64-setup.exe)** · [便携 ZIP](https://github.com/LumaLeaf/lumaleaf-reader/releases/download/v0.2.4/lumaleaf-reader-v0.2.4-win-x64.zip) · [发行说明](https://github.com/LumaLeaf/lumaleaf-reader/releases/latest)
+**[下载 Windows x64 安装版](https://github.com/LumaLeaf/lumaleaf-reader/releases/download/v0.2.5/lumaleaf-reader-v0.2.5-win-x64-setup.exe)** · [便携 ZIP](https://github.com/LumaLeaf/lumaleaf-reader/releases/download/v0.2.5/lumaleaf-reader-v0.2.5-win-x64.zip) · [发行说明](https://github.com/LumaLeaf/lumaleaf-reader/releases/latest)
 
 ## 技术与设计
 

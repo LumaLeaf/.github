@@ -10,7 +10,7 @@ We build open-source desktop apps that put your files first. Our first app is a 
 
 Read a book, compare papers in tabs, or zoom in on a detail in a scan. When you come back, Reader restores your reading position.
 
-**[Install for Windows x64](https://github.com/LumaLeaf/lumaleaf-reader/releases/download/v0.2.4/lumaleaf-reader-v0.2.4-win-x64-setup.exe)** · [Portable ZIP](https://github.com/LumaLeaf/lumaleaf-reader/releases/download/v0.2.4/lumaleaf-reader-v0.2.4-win-x64.zip) · [Release notes](https://github.com/LumaLeaf/lumaleaf-reader/releases/latest)
+**[Install for Windows x64](https://github.com/LumaLeaf/lumaleaf-reader/releases/download/v0.2.5/lumaleaf-reader-v0.2.5-win-x64-setup.exe)** · [Portable ZIP](https://github.com/LumaLeaf/lumaleaf-reader/releases/download/v0.2.5/lumaleaf-reader-v0.2.5-win-x64.zip) · [Release notes](https://github.com/LumaLeaf/lumaleaf-reader/releases/latest)
 
 ## Inside LumaLeaf
 
